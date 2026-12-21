@@ -1,4 +1,4 @@
-# Konah Brown — Personal Portfolio
+# Konah Brown —profile-photo.jpg.
 
 A responsive personal portfolio website built with HTML and CSS.
 
